@@ -24,7 +24,7 @@
   <p>Bu politika, iOS uygulaması <strong>QRadar - QR Kod Okuyucu</strong> ("Uygulama") için geçerlidir. Geliştirici: Murat Menteşe (iletişim: <a href="https://github.com/AminoAsit/qradar-uygulamasi/issues">https://github.com/AminoAsit/qradar-uygulamasi/issues</a>).</p>
   <section>
     <h2>Özet</h2>
-    <p>Uygulama hesap gerektirmez. Taradığın kodlar, oluşturduğun QR tasarımları, sayım oturumları ve geçmiş yalnızca kendi cihazında saklanır; geliştiriciye gönderilmez. Ücretsiz sürümde Google AdMob reklamları (alt banner ve isteğe bağlı ödüllü reklam) gösterilir. Tek seferlik "QRadar Pro" satın alımı reklamları kaldırır.</p>
+    <p>Uygulama hesap gerektirmez. Taradığın kodlar, oluşturduğun QR tasarımları, sayım oturumları ve geçmiş yalnızca kendi cihazında saklanır; geliştiriciye gönderilmez. Ücretsiz sürümde Google AdMob reklamları (alt banner ve isteğe bağlı ödüllü reklam) gösterilir. Uygulamayı geliştirmek için Google Firebase Analytics ile anonim kullanım istatistikleri toplanır. Tek seferlik "QRadar Pro" satın alımı reklamları kaldırır.</p>
   </section>
   <section>
     <h2>Cihazında saklanan veriler</h2>
@@ -35,6 +35,18 @@
       <li>Ayarlar</li>
     </ul>
     <p>Bu veriler uygulamayı sildiğinde silinir. Yedekleme dosyası ya da Excel/CSV/PDF dışa aktarımı yalnızca sen paylaşırsan cihazdan çıkar.</p>
+  </section>
+  <section>
+    <h2>Kullanım istatistikleri (Firebase Analytics)</h2>
+    <p>Hangi özelliklerin daha çok kullanıldığını görmek için uygulama, Google Firebase Analytics'e kullanım bilgisi gönderir:</p>
+    <ul>
+      <li>Açılan sekme (Tara, Oluştur, Sayım, Kayıtlı, Geçmiş) ve yapılan işlemin türü (ör. kod tarandı, tasarım kaydedildi, sayım dışa aktarıldı)</li>
+      <li>Taranan kodun yalnızca türü (ör. bağlantı, Wi-Fi, ürün barkodu) ve kaynağı (kamera/fotoğraf) — kodun içeriği <strong>gönderilmez</strong></li>
+      <li>Uygulama oturumları, uygulama sürümü, cihaz modeli, iOS sürümü ve dil</li>
+      <li>Google'ın IP adresinden çıkardığı kaba konum (ülke/şehir düzeyinde)</li>
+      <li>Bu kuruluma özel, rastgele bir uygulama kimliği; izleme izni verdiysen reklam kimliği (IDFA)</li>
+    </ul>
+    <p>Ad, e-posta, taranan içerik, tasarım metinleri, sayım verileri ve fotoğraflar gönderilmez. Google'ın verileri nasıl işlediği: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
   </section>
   <section>
     <h2>Reklamlar (Google AdMob)</h2>
@@ -66,7 +78,7 @@
   </section>
   <section>
     <h2>Çocuklar</h2>
-    <p>Uygulama çocuklara yönelik değildir. Geliştirici kimseden kişisel veri toplamaz; yalnızca yukarıdaki reklam verileri Google tarafından işlenir.</p>
+    <p>Uygulama çocuklara yönelik değildir. Geliştirici kimseden kişisel veri toplamaz; yalnızca yukarıdaki reklam ve kullanım verileri Google tarafından işlenir.</p>
   </section>
   <section>
     <h2>Destek, değişiklikler ve iletişim</h2>
